@@ -51,3 +51,16 @@ html body .mn-header .mn-trigger {margin-inline-start:0;position:static;display:
   .mn-header nav .mn-desktop-actions .nav-call {position:static;transform:none}
 }
 @media (min-width:851px) and (max-width:1150px) { .mn-header .mn-desktop-actions {position:static;transform:none} }
+
+@media (min-width: 851px) {
+  .site-header nav .mn-desktop-actions .nav-call {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    height: 44px;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+  }
+}
