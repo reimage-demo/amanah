@@ -64,3 +64,14 @@ html body .mn-header .mn-trigger {margin-inline-start:0;position:static;display:
     text-decoration: none;
   }
 }
+
+/* Desktop navigation hover follows RentMeCT's text-color treatment. */
+@media (min-width: 851px) and (hover: hover) and (pointer: fine) {
+  :is(header .mn-desktop > a:not(.nav-join,.nav-call)):hover:not(:focus-visible) {
+    color: #c8cbea !important;
+    background: transparent !important;
+    text-decoration: none !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+  }
+}
