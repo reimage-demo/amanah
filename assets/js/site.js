@@ -7,31 +7,6 @@
   document.querySelectorAll("[data-year]").forEach((el) => {
     el.textContent = new Date().getFullYear();
   });
-  const toggle = document.querySelector(".menu-toggle");
-  const nav = document.querySelector("#navigation");
-  if (toggle && nav) {
-    toggle.hidden = false;
-    nav.dataset.enhanced = "true";
-    const close = () => {
-      nav.classList.remove("is-open");
-      toggle.setAttribute("aria-expanded", "false");
-    };
-    toggle.addEventListener("click", () => {
-      const open = toggle.getAttribute("aria-expanded") !== "true";
-      toggle.setAttribute("aria-expanded", String(open));
-      nav.classList.toggle("is-open", open);
-    });
-    nav.addEventListener("click", (event) => {
-      if (event.target.closest("a")) close();
-    });
-    document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape" && nav.classList.contains("is-open")) {
-        close();
-        toggle.focus();
-      }
-    });
-    window.matchMedia("(min-width: 851px)").addEventListener("change", close);
-  }
   document.addEventListener("click", (event) => {
     const link = event.target.closest("[data-event]");
     if (link) emit(link.dataset.event);
