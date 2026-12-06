@@ -43,4 +43,11 @@ html body .mn-header .mn-trigger {margin-inline-start:0;position:static;display:
 }
 @media(min-width:850.001px){.mn-header .mn-trigger,.mn-fallback {display:none!important}}
 
-@media(min-width:1101px){.mn-header .mn-desktop-profiles {position:absolute;right:108px}}
+
+
+@media (min-width:851px) {
+  .mn-header .mn-desktop-actions {display:flex;align-items:center;gap:8px;pointer-events:auto;white-space:nowrap}
+  .mn-header .mn-desktop-actions {position:absolute;right:24px;top:50%;transform:translateY(-50%)}
+  .mn-header nav .mn-desktop-actions .nav-call {position:static;transform:none}
+}
+@media (min-width:851px) and (max-width:1150px) { .mn-header .mn-desktop-actions {position:static;transform:none} }
