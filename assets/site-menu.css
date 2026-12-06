@@ -65,13 +65,15 @@ html body .mn-header .mn-trigger {margin-inline-start:0;position:static;display:
   }
 }
 
-/* Desktop navigation hover follows RentMeCT's text-color treatment. */
+/* Match the flat pointer-hover state of RentMeCT's desktop social links. */
 @media (min-width: 851px) and (hover: hover) and (pointer: fine) {
-  :is(header .mn-desktop > a:not(.nav-join,.nav-call)):hover:not(:focus-visible) {
-    color: #c8cbea !important;
+  :is(header .mn-desktop-profiles a):hover:not(:focus-visible) {
+    color: inherit !important;
     background: transparent !important;
     text-decoration: none !important;
     border-color: transparent !important;
     box-shadow: none !important;
+    transform: none !important;
+    opacity: 1 !important;
   }
 }
