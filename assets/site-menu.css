@@ -34,8 +34,8 @@ html body .mn-header.mn-bar,html body .mn-header .mn-bar {display:flex;align-ite
 .mn-header .mn-brand img {max-width:100%;object-fit:contain}
 .mn-header .mn-brand>span:not(.brand-logo),#mobile-site-menu .mn-logo>span:not(.brand-logo) {display:none}
 html body .mn-header .mn-desktop,html body .mn-header .mn-source,html body .mn-header .mn-desktop-profiles,html body .mn-header .mn-header-action {display:none!important}
-.mn-header .mn-mobile-profiles {display:flex;order:9;flex:none}
-html body .mn-header .mn-trigger {position:static;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;order:10;flex:none;min-height:44px;min-width:44px;width:44px;height:44px;color:inherit;background:transparent;border:0;border-radius:0;padding:0;transform:none}
+.mn-header .mn-mobile-profiles {display:flex;order:9;flex:none;margin-inline-start:auto}
+html body .mn-header .mn-trigger {margin-inline-start:0;position:static;display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:4px;order:10;flex:none;min-height:44px;min-width:44px;width:44px;height:44px;color:inherit;background:transparent;border:0;border-radius:0;padding:0;transform:none}
 .mn-trigger i {display:block;width:22px;height:2px;background:currentColor}
 .mn-header .mn-trigger::before,.mn-header .mn-trigger::after {display:none}
 .mn-fallback {padding:8px 5vw;min-height:60px;font-family:inherit}
